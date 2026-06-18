@@ -8,12 +8,12 @@ const Footer = (props) => {
         Designed and built with{' '}
         <span className="Footer__Heart">&hearts;</span> by{' '}
         <a
-          href="https://www.linkedin.com/in/aditya-indora-822471370/"
+          href="https://www.linkedin.com/in/aniruddh-kankal/"
           target="_blank"
           rel="noopener noreferrer"
           className="Footer__Link"
         >
-          Ramiz Rahman
+          Aniruddh Kankal
         </a>
       </section>
 
