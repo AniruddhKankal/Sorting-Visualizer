@@ -2,7 +2,7 @@
 
 An interactive web application that helps users understand and visualize how different sorting algorithms work through real-time animations. This project provides an intuitive way to learn sorting concepts by displaying each comparison and swap step visually.
 
-## 🌟 Features
+##  Features
 
 * Visualize sorting algorithms in real time
 * Generate random arrays of different sizes
@@ -11,7 +11,7 @@ An interactive web application that helps users understand and visualize how dif
 * Compare algorithm behavior visually
 * Educational tool for learning Data Structures and Algorithms
 
-## 📚 Algorithms Implemented
+##  Algorithms Implemented
 
 * Bubble Sort
 * Selection Sort
@@ -70,13 +70,6 @@ http://localhost:3000
 
 Sorting algorithms are a fundamental part of computer science. This visualizer helps students and developers understand how different algorithms process data, compare elements, and achieve a sorted array through animated demonstrations.
 
-## 📈 Future Enhancements
-
-* Add algorithm complexity comparison
-* Add dark/light theme support
-* Include more sorting algorithms
-* Add sound effects during sorting
-* Display real-time statistics and performance metrics
 
 ##  Author
 
@@ -84,6 +77,3 @@ Sorting algorithms are a fundamental part of computer science. This visualizer h
 
 GitHub: https://github.com/AniruddhKankal
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a star on GitHub!
